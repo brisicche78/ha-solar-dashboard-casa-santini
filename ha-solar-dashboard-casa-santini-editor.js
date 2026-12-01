@@ -8294,7 +8294,7 @@ function wallboxAdvisorDetails(keys = WALLBOX_POWER_KEYS, {
 
 const CARD_EDITOR_PANEL_TYPE = "ha-solar-dashboard-casa-santini-card-editor-panel";
 const DEFAULT_LANGUAGE = "en";
-const SUPPORTED_LANGUAGES = ["en", "de", "es", "fr", "pl"];
+const SUPPORTED_LANGUAGES = ["en", "de", "es", "fr", "pl", "it"];
 const I18N = {
   "en": {
     "aria.energyRangeSelector": "Select value range",

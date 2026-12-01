@@ -12186,7 +12186,7 @@ const ENERGY_RANGE_OPTIONS = [
 ];
 
 const DEFAULT_LANGUAGE = "en";
-const SUPPORTED_LANGUAGES = ["en", "de", "es", "fr", "pl"];
+const SUPPORTED_LANGUAGES = ["en", "de", "es", "fr", "pl", "it"];
 const I18N = {
   "en": {
     "aria.energyRangeSelector": "Select value range",
