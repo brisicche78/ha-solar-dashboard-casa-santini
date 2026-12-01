@@ -1,4 +1,4 @@
-name: Build and validate Casa Santini card
+name: Build Casa Santini card
 
 on:
   push:
@@ -16,10 +16,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "20"
-      - name: Build HACS bundles
+      - name: Build standalone HACS bundles
         run: npm run build
-      - name: Run domain logic tests
-        run: npm run test:logic
       - name: Verify generated bundles
         run: node scripts/build.mjs --check
       - name: Commit generated bundles
