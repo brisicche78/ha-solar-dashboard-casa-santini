@@ -12174,7 +12174,7 @@ const CARD_EDITOR_TYPE = "ha-solar-dashboard-casa-santini-card-editor";
 const CARD_EDITOR_PANEL_TYPE = "ha-solar-dashboard-casa-santini-card-editor-panel";
 const CARD_EDITOR_BUNDLE = "ha-solar-dashboard-casa-santini-editor.js";
 const REPOSITORY_IMAGE_BASE =
-  "https://raw.githubusercontent.com/404GamerNotFound/ha-solar-dashboard/main/images";
+  "https://raw.githubusercontent.com/brisicche78/ha-solar-dashboard-zucchetti/main/images";
 
 const ENERGY_RANGE_OPTIONS = [
   { key: "live", labelKey: "range.live", label: "Live" },
