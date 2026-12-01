@@ -16,3 +16,5 @@ This is a separate custom card. It uses its own custom element names and bundle 
 The custom bundle will be made available after the automated build and validation complete.
 
 Build workflow tracks the custom source and produces the standalone browser bundles.
+
+Automated build: source is bundled into the two standalone card files on every main-branch update.
