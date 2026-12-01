@@ -14,3 +14,5 @@ The 16 day/night and weather variants are hosted in the companion repository:
 This is a separate custom card. It uses its own custom element names and bundle filenames, so it can coexist with the original card. Do not replace the original HACS card.
 
 The custom bundle will be made available after the automated build and validation complete.
+
+Build workflow tracks the custom source and produces the standalone browser bundles.
