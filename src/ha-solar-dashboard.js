@@ -1703,12 +1703,7 @@ class HaSolarDashboardCard extends HTMLElement {
   }
 
   _statusLabel() {
-    const updatedAt = this._formatRelativeTime(this._latestEntityUpdate());
-    const weather = this.config.show_weather_status ? this._formatWeatherStatus() : "";
-    return [
-      updatedAt ? this._t("status.lastUpdated", { time: updatedAt }) : "",
-      weather,
-    ].filter(Boolean).join(" / ");
+    return this.config.show_weather_status ? this._formatWeatherStatus() : "";
   }
 
   _formatWeatherStatus() {
