@@ -1,10 +1,16 @@
-# Casa Santini – ha-solar-dashboard
+# Casa Santini – Solar Dashboard
 
-Personal customization of [ha-solar-dashboard](https://github.com/404GamerNotFound/ha-solar-dashboard) for the Casa Santini / Zucchetti installation.
+Personal customization of [ha-solar-dashboard](https://github.com/404GamerNotFound/ha-solar-dashboard), based on version 2.3.12.
 
-The original card is kept intact as the upstream baseline. Custom house images are hosted in the companion repository: https://github.com/brisicche78/ha-solar-dashboard-zucchetti/tree/main/images/single_family_home
+![Casa Santini – daytime](https://raw.githubusercontent.com/brisicche78/ha-solar-dashboard-zucchetti/main/images/single_family_home/single_family_home_day.png)
 
-This repository is being prepared; do not install it in Home Assistant until the custom build has been validated.
+## Casa Santini images
 
+The 16 day/night and weather variants are hosted in the companion repository:
+[Casa Santini image collection](https://github.com/brisicche78/ha-solar-dashboard-zucchetti/tree/main/images/single_family_home).
 
-Build validation is performed by the repository GitHub Actions workflow.
+## Installation
+
+This is a separate custom card. It uses its own custom element names and bundle filenames, so it can coexist with the original card. Do not replace the original HACS card.
+
+The custom bundle will be made available after the automated build and validation complete.

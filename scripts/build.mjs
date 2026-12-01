@@ -132,8 +132,8 @@ function buildEditorEntry() {
 }
 
 const entries = [
-  ["ha-solar-dashboard.js", buildEntry()],
-  ["ha-solar-dashboard-editor.js", buildEditorEntry()],
+  ["ha-solar-dashboard-casa-santini.js", buildEntry()],
+  ["ha-solar-dashboard-casa-santini-editor.js", buildEditorEntry()],
 ];
 
 if (checkOnly) {

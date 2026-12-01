@@ -252,12 +252,12 @@ import {
   normalizeHouse,
 } from "../modules/house-variants.js";
 
-const CARD_TYPE = "ha-solar-dashboard-card";
-const CARD_EDITOR_TYPE = "ha-solar-dashboard-card-editor";
-const CARD_EDITOR_PANEL_TYPE = "ha-solar-dashboard-card-editor-panel";
-const CARD_EDITOR_BUNDLE = "ha-solar-dashboard-editor.js";
+const CARD_TYPE = "ha-solar-dashboard-casa-santini-card";
+const CARD_EDITOR_TYPE = "ha-solar-dashboard-casa-santini-card-editor";
+const CARD_EDITOR_PANEL_TYPE = "ha-solar-dashboard-casa-santini-card-editor-panel";
+const CARD_EDITOR_BUNDLE = "ha-solar-dashboard-casa-santini-editor.js";
 const REPOSITORY_IMAGE_BASE =
-  "https://raw.githubusercontent.com/brisicche78/ha-solar-dashboard-zucchetti/main/images";
+  "https://raw.githubusercontent.com/404GamerNotFound/ha-solar-dashboard/main/images";
 
 const ENERGY_RANGE_OPTIONS = [
   { key: "live", labelKey: "range.live", label: "Live" },
@@ -280,7 +280,7 @@ function scriptAssetBaseUrl() {
   const script = scripts
     .map((element) => element.src || element.getAttribute?.("src") || "")
     .reverse()
-    .find((src) => /ha-solar-dashboard(?:\.js|\/)/.test(src));
+    .find((src) => /ha-solar-dashboard-casa-santini(?:\.js|\/)/.test(src));
   return script || globalThis.location?.href || "http://localhost/";
 }
 

@@ -71,7 +71,7 @@ import {
   wallboxSocEntityKey,
 } from "../modules/wallbox.js";
 
-const CARD_EDITOR_PANEL_TYPE = "ha-solar-dashboard-card-editor-panel";
+const CARD_EDITOR_PANEL_TYPE = "ha-solar-dashboard-casa-santini-card-editor-panel";
 const DEFAULT_LANGUAGE = "en";
 const SUPPORTED_LANGUAGES = ["en", "de", "es", "fr", "pl"];
 const I18N = {};

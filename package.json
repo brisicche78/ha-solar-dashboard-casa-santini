@@ -1,8 +1,8 @@
 {
-  "name": "ha-solar-dashboard",
+  "name": "ha-solar-dashboard-casa-santini",
   "version": "2.3.12",
   "private": true,
-  "description": "Validation checks for the HA Solar Dashboard HACS dashboard card.",
+  "description": "Casa Santini customization of the HA Solar Dashboard card.",
   "scripts": {
     "build": "node scripts/build.mjs",
     "i18n:add-key": "node scripts/add-i18n-key.mjs",
